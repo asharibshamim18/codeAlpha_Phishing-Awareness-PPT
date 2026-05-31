@@ -1,0 +1,1 @@
+A PowerPoint presentation on Phishing Awareness Training that explains phishing attacks, common tactics used by cybercriminals, warning signs of phishing emails, real-world examples, and best practices for protecting personal and organizational data.
